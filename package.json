@@ -54,7 +54,6 @@
     "markdownlint-rule-relative-links": "^5.1.1",
     "markdownlint-rule-search-replace": "^1.2.0",
     "prettier": "^3.9.4",
-    "prettier-plugin-autocorrect": "^0.4.3",
     "prettier-plugin-packagejson": "^3.0.2",
     "prettier-plugin-pkg": "^0.22.1",
     "prettier-plugin-sh": "^0.18.1",
